@@ -1,0 +1,10 @@
+Útvonal;Távolság;Magasság;Teljesítés ideje
+Kőszeg - Tömörd;13,8;90;216
+Szajki eh. - Ötvös;14,5;20;220
+Keszthely - Vállus;12,0;250;205
+B.tördemic v.áll. - Káptalantóti;10,8;420;204
+Szárliget v.áll. - Somlyóvár;11,7;320;208
+Tokodi bánya - Dorog v.áll.;13,2;490;247
+Piliscsaba v.áll. - Zsíroshegyi th.;11,9;420;220
+Nagyhideghegyi th. - Nógrád v.áll.;14,5;330;250
+Összesen: 8 szakasz
