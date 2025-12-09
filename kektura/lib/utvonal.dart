@@ -11,10 +11,10 @@ class Utvonal{
   Utvonal(this._utvonal, this._tavolsag, this._magassag, this._teljesitesIdeje);
 
   String nehezsegiSzint(){
-    if(_tavolsag > 4.5 && _tavolsag <= 8){
+    if(_tavolsag >= 4.5){
       return "Könnyű";
     }
-    else if(_tavolsag > 8 && _tavolsag <= 10){
+    else if(_tavolsag >= 8 && _tavolsag < 10){
       return "Közepes";
     }
     else{
